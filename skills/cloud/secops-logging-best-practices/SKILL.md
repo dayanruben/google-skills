@@ -16,14 +16,13 @@ description: >-
 license: Apache-2.0
 metadata:
   author: Google LLC
-  version: "1.1.0"
+  version: "1.1.1"
   publisher: google
   category: Security
 ---
 
 # Google SecOps Logging Best Practices
 
-<!-- disableFinding(LINE_OVER_80) -->
 
 Configure and audit high-signal, threat-driven event logging baselines across Windows, Linux, Kubernetes, Cloud Control Planes, SaaS suites, Operational Technology (OT), and non-EDR network appliances for Google Security Operations (Google SecOps).
 
@@ -35,7 +34,7 @@ Configure and audit high-signal, threat-driven event logging baselines across Wi
 
 ## Prerequisites & IAM
 
-* **Setup & Auth**: Install Google Cloud CLI (https://docs.cloud.google.com/sdk/docs/install.md.txt; never auto-install without approval), set `gcloud config set project {project_id}`, verify an active Cloud Billing account, and authenticate via `gcloud auth login` and `gcloud auth application-default login` (or Workload Identity Federation / ADC).
+* **Setup & Auth**: Install Google Cloud CLI (https://docs.cloud.google.com/sdk/docs/install-sdk.md; never auto-install without approval), set `gcloud config set project {project_id}`, verify an active Cloud Billing account, and authenticate via `gcloud auth login` and `gcloud auth application-default login` (or Workload Identity Federation / ADC).
 * **APIs & IAM**: Run `gcloud services enable chronicle.googleapis.com logging.googleapis.com monitoring.googleapis.com`. Use least-privilege roles (`roles/chronicle.editor`, `roles/chronicle.viewer`, `roles/logging.logWriter`, `roles/logging.configWriter`).
 * **Region, Pricing & Cleanup**: Default to `us` or `us-central1` (`gcloud config set compute/region us-central1`; see https://cloud.google.com/about/locations), review https://cloud.google.com/pricing, and delete temporary test sinks or staging buckets (`gcloud storage rm -r gs://{staging_bucket}`) after validation.
 
