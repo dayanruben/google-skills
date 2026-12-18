@@ -156,7 +156,7 @@ This command gives you an option to also remove obsolete skills.
   - [**BigQuery Migration Data Exporter**](./skills/cloud/bigquery-migration-data-exporter)
   - [**BigQuery Migration Data Loader**](./skills/cloud/bigquery-migration-data-loader)
   - [**BigQuery Migration Metadata Extraction**](./skills/cloud/bigquery-migration-metadata-extractor)
-  - [**BigQuery Migration Service (BQMS) SQL Translator**](./skills/cloud/bigquery-migration-sql-translator)
+  - [**BigQuery Migration Service SQL Translator**](./skills/cloud/bigquery-migration-sql-translator)
   - [**BigQuery Migration Validator**](./skills/cloud/bigquery-migration-validator)
   - [**BigQuery Observability**](./skills/cloud/bigquery-observability)
   - [**BigQuery Optimization Workflow**](./skills/cloud/bigquery-optimization)
@@ -178,6 +178,7 @@ This command gives you an option to also remove obsolete skills.
   - [**Spanner Graph Schema Design & Topology Best Practices**](./skills/cloud/spanner-graph-schema-best-practices)
   - [**Spanner Relational-to-Property-Graph Schema Conversion**](./skills/cloud/spanner-relational-to-graph)
 - **Developer tools**
+  - [**Artifact Registry Troubleshooting**](./skills/cloud/artifact-registry-troubleshooting)
   - [**Cloud Build Basics**](./skills/cloud/cloud-build-basics)
   - [**Cloud Deploy Pipelines**](./skills/cloud/google-cicd-release-orchestration)
   - [**Developer Device Platform Device Run**](./skills/cloud/developer-device-platform-device-run)
