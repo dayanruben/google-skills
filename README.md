@@ -231,6 +231,7 @@ This command gives you an option to also remove obsolete skills.
   - [**Google Cloud Well-Architected Framework skill for the Sustainability pillar**](./skills/cloud/google-cloud-waf-sustainability)
 - **Security and identity**
   - [**API Gateway Backend Security and Rate Limiting**](./skills/cloud/api-gateway-backend-security-and-rate-limiting)
+  - [**Assured Workloads Violation Assessor**](./skills/cloud/assuredworkloads-violation-assessor)
   - [**Assured Workloads violation remediation**](./skills/cloud/assuredworkloads-violation-remediation)
   - [**Cloud Armor OWASP Rule Upgrader (CRS 3.0/3.3 -> 4.22)**](./skills/cloud/cloud-armor-crs-rule-upgrader)
   - [**Compliance Environment Assessor Skill**](./skills/cloud/assuredworkloads-environment-assessor)
@@ -272,13 +273,13 @@ This command gives you an option to also remove obsolete skills.
   - [**Google Ads API Account Performance Diagnostics Skill**](./skills/ads/google-ads-api-account-diagnostics)
   - [**Google Ads API MCP Server Installation**](./skills/ads/google-ads-api-mcp-setup)
   - [**Google Ads API Quickstart**](./skills/ads/google-ads-api-quickstart)
+  - [**Google Ads iOS App Promotion Developer**](./skills/ads/google-ads-ios-app-promotion-developer)
   - [**Google Mobile Ads SDK - Banner Ads**](./skills/ads/google-mobile-ads-banner)
   - [**Google Mobile Ads SDK - Install**](./skills/ads/google-mobile-ads-get-started)
   - [**Google Mobile Ads SDK - Interstitial Ads**](./skills/ads/google-mobile-ads-interstitial)
   - [**Google Mobile Ads SDK - Rewarded Ads**](./skills/ads/google-mobile-ads-rewarded)
   - [**IMA DAI SDK**](./skills/ads/ima-dai-sdk)
   - [**IMA SDK client-side**](./skills/ads/ima-sdk-client-side)
-  - [**iOS App Growth Developer**](./skills/ads/ios-app-growth-developer)
   - [**Migrate Google Publisher Tag configuration to setConfig and getConfig**](./skills/ads/google-publisher-tag-migrate-to-setconfig)
   - [**Validate Google Mobile Ads SDK Integration**](./skills/ads/google-mobile-ads-validate)
 - **Others**
